@@ -1,0 +1,8 @@
+{
+  "pageTitle": "Идёмвкино",
+  "expectedDaysCount": 7,
+  "expectedMoviesCount": {
+    "min": 1
+  },
+  "selectedDayClass": "page-nav__day_chosen"
+}

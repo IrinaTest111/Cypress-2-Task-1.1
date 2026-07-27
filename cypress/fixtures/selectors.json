@@ -1,0 +1,34 @@
+{
+  "mainPage": {
+    "dayNav": ".page-nav__day",
+    "todayDay": ".page-nav__day_today",
+    "chosenDay": ".page-nav__day_chosen",
+    "seanceTimeLink": ".movie-seances__time"
+  },
+  "hallPage": {
+    "chairs": ".buying-scheme__chair",
+    "availableChairs": ".buying-scheme__chair:not(.buying-scheme__chair_taken)",
+    "vipChairs": ".buying-scheme__chair_vip",
+    "takenChairs": ".buying-scheme__chair_taken",
+    "bookButton": ".acceptin-button"
+  },
+  "paymentPage": {
+    "ticketInfo": ".ticket__info",
+    "ticketTitle": ".ticket__title",
+    "ticketChairs": ".ticket__chairs",
+    "ticketHall": ".ticket__hall",
+    "ticketStart": ".ticket__start",
+    "ticketCost": ".ticket__cost",
+    "getCodeButton": ".acceptin-button",
+    "ticketQR": ".ticket__info-qr",
+    "ticketHint": ".ticket__hint"
+  },
+  "loginPage": {
+    "emailInput": ".login__input[type='email']",
+    "passwordInput": ".login__input[type='password']",
+    "submitButton": ".login__button",
+    "loginForm": ".login__form",
+    "loginTitle": ".login__title",
+    "errorMessage": ".login__error"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "validUser": {
+    "email": "qamid@qamid.ru",
+    "password": "qamid",
+    "description": "Happy path - правильные учетные данные"
+  },
+  "invalidUser": {
+    "email": "wrong@email.com",
+    "password": "wrongpassword",
+    "description": "Sad path - неверные учетные данные"
+  },
+  "adminUser": {
+    "email": "qamid@qamid.ru",
+    "password": "qamid",
+    "role": "admin"
+  },
+  "guestUser": {
+    "email": "guest@example.com",
+    "password": "guest123",
+    "role": "guest"
+  }
+}
